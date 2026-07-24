@@ -10,7 +10,7 @@ export default function Team() {
     { 
       name: "Lisa Su", 
       role: "Head of UI/UX Design", 
-      imageSrc: "/lisa.jpg" // 🌟 Clean path without empty spaces
+      imageSrc: "/lisa_su.jpg" // 🌟 Clean path without empty spaces
     },
     { 
       name: "Jensen Huang", 
